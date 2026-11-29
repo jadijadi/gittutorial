@@ -98,6 +98,7 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [Erfan Mousavi](https://github.com/erfanmousavi-dev) :trollface:
 - [Dev_Weavers](https://github.com/programmerzeynalzadeh2006-dev) 💻🖱️
 - [Alireza Gorji](https://github.com/Alirezagj1) :blush:
+- [Amirali Vardast](https://github.com/amiralivardast)
 - [ELOIDXD](https://github.com/ELOIDXD) :wave:
 - [Shahin Nahavndi](https://github.com/shahennahavnde) 💻
 - [Mohammad Sadegh Alirezaei](https://github.com/AlirezaieS) /irl
