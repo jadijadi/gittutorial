@@ -741,6 +741,7 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [Milad Parvizi](https://github.com/miladp55) :facepunch:
 - [Milad Rezaei:skull::scorpius:](https://github.com/miladstar77)
 - [**Milad Soleymani**](https://github.com/Milad-Soleymani)</Thanks JADI :)>
+- [Milad Torkaman](https://github.com/milad-torkaman/)
 - [Milad Zadeh Soltani](https://github.com/dev-awa) :computer:
 - [milad zamir](https://github.com/miladzamir)
 - [Mina Darvishi 💎](https://github.com/minadarvishi)
