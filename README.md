@@ -104,6 +104,7 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [Armin Emami](https://github.com/armin-lambda) ⌨️
 - [Erfan Mousavi](https://github.com/erfanmousavi-dev) :trollface:
 - [Dev_Weavers](https://github.com/programmerzeynalzadeh2006-dev) 💻🖱️
+- [**Hosein Torkashvand**](https://github.com/hosein-t) ✦ 06 dec 2026 ✦  Straight from Maktabkhooneh! 🚀
 - [Alireza Gorji](https://github.com/Alirezagj1) :blush:
 - [Amirali Vardast](https://github.com/amiralivardast)
 - [ELOIDXD](https://github.com/ELOIDXD) :wave:
