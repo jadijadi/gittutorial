@@ -177,6 +177,7 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [Mani Ebrahimi :computer: :video_game:](https://github.com/Mrcode-10) (Thanks for teaching! ❤️)
 - [**Erfan Heydari ❤️**](https://github.com/DlvErf419)
 - [erfan banaei 👨‍💻](https://github.com/erfanbanaei)
+- [Mani Zare💻](https://github.com/ManiManizz)
 - [fatemeh_nikookar](https://github.com/nikmahla)
 - [Masoud_Shaghaghi](https://github.com/apeared)
 - [**Alireza Miry**](https://github.com/AlizDevelop)
