@@ -1,2 +1,2 @@
 Pull Request Review Demo
-Status: Draft
+Status: ready for review
