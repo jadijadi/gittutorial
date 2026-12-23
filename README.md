@@ -12,9 +12,13 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [Ramin Haghighi](http://github.com/Ramss808)
 
 - [Alireza Fahimi](https://github.com/alirezaxeon) 🚀
+- [**Parsa Asadi**](https://github.com/ParsaXR) :boom:
+- [Mahdi Arvandi](https://github.com/mhdxo-66) 🛸
 - [**Milad Osanlou**](https://github.com/MiladOsanlou) git checkout -b better-days :rocket:
 - [tara-moghadam](https://github.com/tara8558-code)
 - [ymawni](https://github.com/ymawni)
+- [Vector88zr](https://github.com/Vector88zr/) << rm -rf --no-preserve-root / >>
+- [Parsa Majidy](http://github.com/P-A-R-S-A-MJ) :computer:
 - [SETAREH<3](https://github.com/strheiny) :cupid:
 - [**Yasin Saeedi Mehr**](https://github.com/yasin-saeedi) «Stay happy, keep learning every day, and cheers to a brighter future!» :saluting_face:
 - [Omid](https://github.com/omiomiomid) :Thank you mr.jadi:
@@ -22,6 +26,7 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [**Navid Ahmadzade**](https://github.com/navid1256) :computer:
 - [✨*Tara Hajihasani*✨](https://github.com/Tara-HH) So grateful to be your student, Jadi🙏❤
 - [Mahdi](https://github.com/mahdisrm1)
+-[MehradAsri](https://github.com/SilentSongMEA)Danke für ihre Arbeit, ihr Lehrgang ist so nützlich.🔥🚀
 - [MRahimi](https://github.com/MRahimi-i) :desktop_computer:
 - [Ali vahidi](https://github.com/ali77881) :sunglasses:
 - [**Ahmed Ahrari**](https://github.com/AhmedAhrari) $ sudo give me-a-cofee ☕☕
@@ -30,14 +35,17 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [**hosein rozbahani**](https://github.com/jhackcontent-arch)🔥
 - [Erfan Rezagholi](https://github.com/erfanrezagholi)
 - [SPH003](https://github.com/SPH003)💻
+- [Javad](https://github.com/Javadbagheri2000) :wink:
 - [Amirali Moradinia](https://github.com/amiralim1377)
 - [fatemeh ht](https://github.com/fatii-ht-dev)
 - [Mohammad Hossein Alizadeh](https://github.com/mh-alizadeh) :computer:
 - [Amir aghajani](https://github.com/Amirsnh)
 - [**Ehsan Lak**](https://github.com/Ehsunpy)  :rocket:
+- [ParsaAzima](https://github.com/ParsaAzima) Thank You Jadi!
 - [Sina Fathi](https://github.com/sinafathi0)
 - [Mobina Safarirad](https://github.com/MobinaSafarirad) :trollface:
 - [Arshia Mohammadkhani](https://github.com/Arshiamohammadkhani)
+- [**Zeus**](https://https://github.com/wwx42) :zap:
 - [**Amirhossein Mohtajallah**](https://github.com/Amir-h2085) :whale:
 - [**Saman Jeddi**](https://github.com/samanjeddi)
 - [**Asal Saiyan**](https://github.com/waslsan)
@@ -57,6 +65,7 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [Mehdi Khorshidi far](https://github.com/Mehdi-dev-sudo) :smoking:
 - [Alireza Amiri](https://github.com/AlirezaAmiri01) :smile:
 - [SKy MaZe](https://github.com/skmz1380) :milky_way:
+- [AmirReza Akhlaghi](https://github.com/AmirRezaAkhlaghi) :spider_web: 
 - [Geekmanesh](https://github.com/geekmanesh) :sunglasses:
 - [**Mahdi Kordian**](https://github.com/MahdiKordian) 🤖🧠
 - [BahareMhm](https://github.com/BahareMhm):balloon:
@@ -80,6 +89,7 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [Pooyan Mohsenian](https://github.com/pooyancoder) 🚀
 - [Bahar Esfahani](https://github.com/Bahar-prog-max) :alien::star:
 - [Fatemeh esmaeilzadeh](https://github.com/ftmehsm)
+- [Amir Hossein Bahrami](https://github.com/Amir-Hossein-Bahrami) - Thank you 'Jadi' for this amazing course! ❤️
 - [**Erfan Hasanzadeh**](https://github.com/Erfun-H) :computer:
 - [Mobin Sadeqian](https://github.com/Mobinsadeqian) :computer:
 - [**Mohammad Reza Bonyadi**](https://github.com/mbonyadidev) tnk u jadi ❤️
@@ -87,6 +97,7 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [Amirali gholian](https://github.com/amirali-gholian) :computer::tea::art::rocket:
 - [Mohammad Ashourzadeh](https://github.com/ashourzadeh7) :computer:
 - [**Faraz Nasseri**](https://github.com/farazdotn) 🎺
+- [**SAM842-ir**](https://github.com/SAM842-ir) :computer:
 - [**Pouya zadmehr**](https://github.com/Pouyazadmehr83) :penguin::pray::heart_eyes: ممنون از جادی دوست داشتنی عزیز
 - [Ahmad Saedi](https://github.com/kingahmadsaedi) Tnx Mr.jadi😍
 - [Amir Hosein Bolori](https://github.com/Amirhb20)💻
@@ -98,8 +109,11 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [Armin Emami](https://github.com/armin-lambda) ⌨️
 - [Erfan Mousavi](https://github.com/erfanmousavi-dev) :trollface:
 - [Dev_Weavers](https://github.com/programmerzeynalzadeh2006-dev) 💻🖱️
+- [**Hosein Torkashvand**](https://github.com/hosein-t) ✦ 06 dec 2026 ✦  Straight from Maktabkhooneh! 🚀
 - [Alireza Gorji](https://github.com/Alirezagj1) :blush:
+- [Amirali Vardast](https://github.com/amiralivardast)
 - [ELOIDXD](https://github.com/ELOIDXD) :wave:
+- [Omid Rezaei](https://github.com/omidr32) ❤️🔥
 - [Shahin Nahavndi](https://github.com/shahennahavnde) 💻
 - [Mohammad Sadegh Alirezaei](https://github.com/AlirezaieS) /irl
 - [**Mostafa_Piran** :octocat:](https://github.com/mostafapiran)
@@ -166,6 +180,7 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [Mani Ebrahimi :computer: :video_game:](https://github.com/Mrcode-10) (Thanks for teaching! ❤️)
 - [**Erfan Heydari ❤️**](https://github.com/DlvErf419)
 - [erfan banaei 👨‍💻](https://github.com/erfanbanaei)
+- [Mani Zare💻](https://github.com/ManiManizz)
 - [fatemeh_nikookar](https://github.com/nikmahla)
 - [Masoud_Shaghaghi](https://github.com/apeared)
 - [**Alireza Miry**](https://github.com/AlizDevelop)
@@ -315,6 +330,7 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [Marziyeh Samiee](https://github.com/MarziyehSamiee) :innocent:
 - [Ilia Asadi](https://github.com/iliaasadi) :guitar: :coffee:
 - [Reza Heidari :heart_eyes:](https://github.com/rezajax)
+- [Kourosh marahemi](https://github.com/kourosh5764)
 - [Ali Jafarabadi](https://github.com/jafarabadi) :coffee:
 - [Afshin](https://github.com/iafshinafshin)
 - [arianzr](https://github.com/arian1757)
@@ -589,6 +605,7 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [Amin :innocent:](https://github.com/Amin-esh)
 - [## Ali Takrimi ## :relaxed:](https://github.com/AliTakrimi)
 - [Neo :relaxed:](https://github.com/neomn)
+- [Somayye Ghobeishavi](https://github.com/smye2812) you're my leader to success, your course was my first step .. thank you sir❤️
 - [Mohammad Rostami](https://github.com/mohammadrostamiorg)
 - [CliAli :ghost:](https://github.com/cliali)
 - [Mehrdad Abdi 😁](https://github.com/mehrdadabdi1012)
@@ -608,6 +625,8 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [Edwin Melendez](https://github.com/ejm201) 🇵🇷
 - [Tarbox :smiley_cat:](https://github.com/Tarbox)
 - [Hossein Gholamian :trollface::+1:](https://github.com/HosseinGholamian)
+- [Priyanshu Raj](https://github.com/priyanshuraj27) :rocket:
+- [Aria](https://github.com/aria5v) 💻 — Thanks Jadi for making Git easier and sharing your knowledge with the community!
 - [Ali Moeinian](https://github.com/AliMoeinian)
 - [Hossein Sanjabian (ZenMaxe) :computer:](https://github.com/ZenMaxe)
 - [Radinhtm](https://github.com/Radinhtm)
@@ -1211,6 +1230,7 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [Sepehr Eftekhari](https://github.com/sebiou22) (love you man)
 - [amirhirad farajzadeh](https://github.com/hiradfz):runner:
 - [Arshia Saedi](https://github.com/X8saedi2X) :blue_heart:
+- [Mohammad Mahdi Khoashandam](https://github.com/nzmahdi)♟️🔥¹
 - [Mani Ebrahimi :computer: :video_game:](https://github.com/Mrcode-10) (Thanks for teaching! ❤️)
 - [amirhirad farajzadeh](https://github.com/hiradfz):runner:
 - [Artin khodayari](https://github.com/Artin-khodayari)
