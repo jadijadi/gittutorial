@@ -11,6 +11,7 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 # List of people who know git
 
 - [Ramin Haghighi](http://github.com/Ramss808)
+- [Ramin Haghighi](http://github.com/Ramss808)
 - [Soheil Shiravi](https://github.com/SoheilShiravi) 😡
 - [Alireza Fahimi](https://github.com/alirezaxeon) 🚀
 - [**Parsa Asadi**](https://github.com/ParsaXR) :boom:
@@ -82,6 +83,7 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [Parham Razavi fard ](https://github.com/ParhamRazavifard-fb) $ Sudo apt install Jadi 🔥🔥🔥
 - [Mobina hsz](https://github.com/mobina-hsz) :honeybee:
 - [Armin Emami](https://github.com/armin-lambda) ⌨️
+- [Jay Sepehri](https://github.com/sepehrime)
 - [Arad Mansouri](https://github.com/AradMansouri) :keyboard:
 - [ProfiDE](https://github.com/ProfiDE) :seedling:
 - [Amirali Farhadi](https://github.com/farhadiamirali403-lab) ☕
