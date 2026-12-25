@@ -10,7 +10,7 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 
 # List of people who know git
 - [Ramin Haghighi](http://github.com/Ramss808)
-
+- [Soheil Shiravi](https://github.com/SoheilShiravi) 😡
 - [Alireza Fahimi](https://github.com/alirezaxeon) 🚀
 - [**Parsa Asadi**](https://github.com/ParsaXR) :boom:
 - [Mahdi Arvandi](https://github.com/mhdxo-66) 🛸
@@ -44,11 +44,13 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [ParsaAzima](https://github.com/ParsaAzima) Thank You Jadi!
 - [Sina Fathi](https://github.com/sinafathi0)
 - [Mobina Safarirad](https://github.com/MobinaSafarirad) :trollface:
+- [Arshia Mohammadkhani](https://github.com/Arshiamohammadkhani)
 - [**Zeus**](https://https://github.com/wwx42) :zap:
 - [**Amirhossein Mohtajallah**](https://github.com/Amir-h2085) :whale:
 - [**Saman Jeddi**](https://github.com/samanjeddi)
 - [**Asal Saiyan**](https://github.com/waslsan)
 - [**Nastaran Taghavi**](https://github.com/NstrnHub) :information_desk_person::purple_heart:
+- [**Mohammad Hasan**](https://github.com/Mohammadtech-cpu) :information_desk_person::purple_heart:
 - [**Hosein Sadeghi**](https://github.com/United-Strange) :muscle:
 - [*Yasmin*](https://github.com/Yasmin-Shokri):rocket::rainbow:
 - [Hosna Hajimohammadi](https://github.com/Lodgoer)🐛
@@ -131,6 +133,8 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [**Mahdi Manzouri**](https://github.com/mahdimanzouri) ⭐🔭
 - [Amir Mahdi](https://github.com/Amir-Mahdi-Barati) 🤖📺💻
 - [Farhad Fallahi](https://github.com/FarhadJs) :computer::video_game::hand_with_index_finger_and_thumb_crossed::white_heart:
+- [Persheng Kordestani](https://github.com/PershengKord) :sun_with_face: 
+
 - [Ata Kiani](https://github.com/atakiani)
 - [Pouria Aalamifar](https://github.com/aalamifar)
 - [Masoud Taban](https://github.com/mass-taban)
@@ -159,7 +163,7 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [Sepanta Bahmani](http://github.com/SepantaBahmani) 🍕💻
 - [Mohaddeseh Haji Hashemi](https://github.com/Mohadesehajihashemi) 💻
 - [rezakhodadoost](https://github.com/rezakhodadoost)
-- [Daniyal Ajalloueian](https://github.com/ItzAjall)
+- [Daniyal Ajalloueian](https://github.com/DaniyalAjalloueian)
 - [Mahsa Karimi](https://github.com/mahsakarimi-AI) :blossom: Learning with you always feels so enjoyable.Thank you, Jadi! :sparkles: :first_quarter_moon_with_face:
 - [Kavian Sherkatfar](https://github.com/kavianpcx)
 - [Mersad Mostofian](https://github.com/Mersad-Mostofian)🐋
@@ -875,6 +879,8 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [arash MohammadGholinejad :relaxed:](https://github.com/Arashmgholinejad)
 - [Sir.Alirezal](https://github.com/sirAlireza)
 - [ Mojtaba_Shiri ](https://github.com/MojtabaShiri)
+
+- [Danial Paripoor](https://github.com/DanielParipoor)
 - [Yasamin Ashoori :octocat: :sun_with_face:](https://github.com/yasaminashoori)
 - [Jahani :+1:](https://github.com/jahani)
 - [Mohammad_Amin:smiley:](https://github.com/aminsoheyli)
